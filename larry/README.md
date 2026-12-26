@@ -33,7 +33,7 @@ There were a few adventures for city boys in the suburbs of Grand Rapids, MI in 
 Other adventures involved Plaster Creek. When the creek was flooded, we put my dad&rsquo;s small fiberglass boat into the creek, but the rushing water stuck the bow between the trunks of a forked tree. The stern bent around, causing a crack in the bottom of the boat. We did this during noon-hour from school. Sears repaired the boat under the warranty, no questions asked. Those steel tubs for hand mixing concrete or plaster made good flat-bottom boats for poling in swamps. Construction projects also provided materials for building forts in the woods.  
 
 <img src="../ethan/img/ethan-in-a-pipe.jpg" style="width:400px"><br>
-Larry's grandson Ethan explores a tunnel at the new dam construction in Anderson, South Carolina in April, 2010.<br><br>
+Larry's grandson explores a tunnel at the new dam construction in Anderson, South Carolina in April, 2010.<br><br>
 
 When the creek was at a normal level, we could get our bikes into the storm sewer outlet that was six feet in diameter. Then, with flashlights, we could ride and see the city from a different perspective. If you try this at home, do it on a sunny day. Other boys would follow our progress at street level, and inform us of our location when we talked at a storm sewer grate. As the sewer narrowed, we had to leave the bikes and walk. The brave Dennis Cortman crawled into the smallest concrete pipe and wrote his name. Years later, Dennis owned a bright yellow 1949 Mercury convertible. He was a legend in his time.  
 
@@ -161,7 +161,7 @@ Ron and his second wife Donna ofter visited Darlene and I at Coloma.  They built
 
 ## Coloma, Michigan
 
-Larry and Darlene lived in Coloma, Michigan. Loren visited in the summers.  
+Larry and Darlene lived in Coloma, Michigan.  
 Larry drove for [Dean the Beer Man](https://www.davenportfamily.com/obituary/Phillip-Sanders) for 13 1/2 years.  
 
 ## Plainwell, Michigan
